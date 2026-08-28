@@ -1,10 +1,10 @@
 <resources>
-    <string name="app_name">Tracky </string>
+    <string name="app_name">CRIS TRACKER</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
     <string name="target_date">Target date</string>
     <string name="create_a_reminder"><b>Create a Reminder</b></string>
-    <string name="tracky">Tracky : Track your Goal</string>
+    <string name="tracky">CRIS TRACKER : Track your Goal</string>
     <string name="visulization">Easy visulization</string>
     <string name="create_and_go">Let\'s Create and Go</string>
 

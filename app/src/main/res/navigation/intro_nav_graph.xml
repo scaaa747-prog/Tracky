@@ -7,17 +7,17 @@
 
     <fragment
         android:id="@+id/welcomeFragment"
-        android:name="achivementtrackerbyamit.example.achivetracker.appIntro.slider.WelcomeFragment"
+        android:name="com.bt.cristracker.appIntro.slider.WelcomeFragment"
         android:label="fragment_welcome"
         tools:layout="@layout/fragment_welcome" />
     <fragment
         android:id="@+id/visulizationFragment"
-        android:name="achivementtrackerbyamit.example.achivetracker.appIntro.slider.VisulizationFragment"
+        android:name="com.bt.cristracker.appIntro.slider.VisulizationFragment"
         android:label="fragment_visulization"
         tools:layout="@layout/fragment_visulization" />
     <fragment
         android:id="@+id/lastStepFragment"
-        android:name="achivementtrackerbyamit.example.achivetracker.appIntro.slider.LastStepFragment"
+        android:name="com.bt.cristracker.appIntro.slider.LastStepFragment"
         android:label="fragment_last_step"
         tools:layout="@layout/fragment_last_step" />
 </navigation>

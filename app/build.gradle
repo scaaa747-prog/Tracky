@@ -6,7 +6,7 @@ android {
     buildToolsVersion "30.0.3"
 
     defaultConfig {
-        applicationId "achivementtrackerbyamit.example.achivetracker"
+        applicationId "com.bt.cristracker"
         minSdkVersion 26
         multiDexEnabled true
         targetSdkVersion 31
