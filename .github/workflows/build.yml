@@ -9,7 +9,7 @@ on:
 
 jobs:
   build:
-    name: Build Debug APK
+    name: Build Signed APKs
     runs-on: ubuntu-latest
 
     steps:
@@ -26,12 +26,19 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
-      - name: Build Debug APK with Gradle
-        run: ./gradlew assembleDebug --stacktrace
+      - name: Build Signed APKs with Gradle
+        run: ./gradlew assemble --stacktrace
 
-      - name: Upload Debug APK Artifact
+      - name: Upload Release APK
         uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: Tracky-Debug-APK
+          name: CRIS-TRACKER-Release-APK
+          path: app/build/outputs/apk/release/*.apk
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: CRIS-TRACKER-Debug-APK
           path: app/build/outputs/apk/debug/*.apk
